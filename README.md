@@ -1,54 +1,39 @@
-🌸 Iris Species Prediction using Machine Learning
-📌 Project Overview
+Iris Species Prediction using Machine Learning
+Project Overview
 
-This project demonstrates an end-to-end machine learning workflow for predicting Iris flower species using Logistic Regression. It includes data preprocessing, feature scaling, model training, and evaluation. The trained model is deployed using Gradio, providing an interactive web interface for real-time predictions based on sepal and petal measurements.
+This project implements an end-to-end machine learning workflow to predict Iris flower species using Logistic Regression. It includes data preprocessing, feature scaling, model training, and evaluation. The trained model is deployed using Gradio to provide an interactive web interface for real-time predictions based on sepal and petal measurements.
 
-📂 Dataset
+Dataset
 
-Iris Dataset
+The Iris dataset contains measurements of sepal length, sepal width, petal length, and petal width for three species: Setosa, Versicolor, and Virginica.
 
-Features: Sepal Length, Sepal Width, Petal Length, Petal Width
-
-Target: Species (Setosa, Versicolor, Virginica)
-
-⚙️ Technologies Used
+Technologies Used
 
 Python
-
 NumPy
-
 Pandas
-
-Matplotlib & Seaborn
-
+Matplotlib
+Seaborn
 scikit-learn
-
 Gradio
 
-🤖 Machine Learning Model
+Machine Learning Model
 
-Logistic Regression (Multiclass Classification)
+Logistic Regression is used for multiclass classification. Features are standardized using StandardScaler, and model performance is evaluated using accuracy and confusion matrix.
 
-Feature scaling using StandardScaler
+Features
 
-Model evaluation using Accuracy Score & Confusion Matrix
+Data preprocessing and cleaning
+Exploratory data analysis and visualization
+Model training and evaluation
+Interactive prediction using Gradio
 
-🚀 Features
+How to Run
 
-Data analysis and visualization
+Install the required libraries.
+Run the script or notebook to train the model.
+Launch the Gradio interface to make predictions.
 
-Machine learning model training
+Output
 
-Interactive Gradio web app for prediction
-
-▶️ How to Run
-
-Install required libraries
-
-Run the notebook/script to train the model
-
-Launch the Gradio app to predict Iris species
-
-✨ Output
-
-Users can input flower measurements and instantly get the predicted Iris species through a web interface.
+The application allows users to enter flower measurements and instantly predicts the Iris species.
